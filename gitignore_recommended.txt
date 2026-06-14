@@ -1,0 +1,62 @@
+# Recommended .gitignore contents — copy into your repository root as `.gitignore`
+# Ignore large model files, training outputs, and runtime artifacts
+
+# ==========================================
+# Large Datasets, Archives, and Data Folders
+# ==========================================
+archive/
+AcneDataset/
+*.rf.*
+
+# ==========================================
+# Models and weights
+# ==========================================
+models/
+runs/
+*.pt
+*.pth
+*.keras
+*.h5
+*.ckpt
+
+# Serialized ML artifacts
+*.pkl
+
+# ==========================================
+# Model Whitelist (Force Git to track these specific files)
+# ==========================================
+!models/basic_vs_active_rf.pkl
+!models/best_acne_yolov8s_single_class.pt
+
+# ==========================================
+# Databases and journals
+# ==========================================
+*.db
+*.db-journal
+
+# User uploads and runtime-generated files
+static/uploads/
+instance/
+
+# Evaluation outputs and experiment summaries
+evaluation_results/
+evaluation_results_yolov5/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Large generated CSVs
+acne_synthetic_data.csv
+skincare_routine_dataset.csv
+
+# Vendor or extracted examples
+.gitignore/yolov5/

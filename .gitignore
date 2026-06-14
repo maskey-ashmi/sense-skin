@@ -1,0 +1,66 @@
+# Ignore large model files, training outputs, and runtime artifacts
+
+# Models and weights (ignore all by default, whitelist important ones below)
+models/
+runs/
+*.pt
+*.pth
+*.keras
+*.h5
+*.ckpt
+
+# Serialized ML artifacts
+*.pkl
+
+# Databases and journals
+*.db
+*.db-journal
+
+# User uploads and runtime-generated files
+static/uploads/
+instance/
+
+# Evaluation outputs and experiment summaries
+evaluation_results/
+evaluation_results_yolov5/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Large generated CSVs (optional)
+acne_synthetic_data.csv
+skincare_routine_dataset.csv
+
+# Vendor or extracted examples
+.gitignore/yolov5/
+
+# Archive of moved artifacts
+/archive/
+
+# --- Whitelist: keep these tracked (adjust names if necessary) ---
+!models/
+!models/basic_vs_active_rf.pkl
+!models/best_acne_yolov8s_single_class.pt
+
+# Keep web application code and routes
+!app.py
+!config.py
+!routes/
+!database/
+
+# Keep training scripts you asked to track
+!train_yolov8.py
+!train_simple_random_forest.py
+
+datasets 
+
+*.png

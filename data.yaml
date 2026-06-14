@@ -1,0 +1,9 @@
+# Train/val/test sets
+path: dataset  # dataset root dir
+train: train/images  # train images (relative to 'path')
+val: valid/images  # val images (relative to 'path')
+test: test/images  # test images (optional)
+
+# Classes
+nc: 4
+names: ['dark spot', 'papules', 'pustules', 'whiteheads']

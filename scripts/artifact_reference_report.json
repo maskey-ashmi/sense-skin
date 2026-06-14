@@ -1,0 +1,967 @@
+{
+  "root": "D:\\skin_project - Copy - Copy",
+  "artifact_count": 70,
+  "artifacts": [
+    {
+      "path": ".gitignore\\AcneDataset\\test\\_test_classes.csv",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\.gitignore\\AcneDataset\\test\\_test_classes.csv"
+    },
+    {
+      "path": ".gitignore\\AcneDataset\\train\\_train_classes.csv",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\.gitignore\\AcneDataset\\train\\_train_classes.csv"
+    },
+    {
+      "path": ".gitignore\\AcneDataset\\valid\\_valid_classes.csv",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\.gitignore\\AcneDataset\\valid\\_valid_classes.csv"
+    },
+    {
+      "path": ".gitignore\\weekly_forests.pkl",
+      "referenced_in": [
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": ".gitignore\\yolov5s.pt",
+      "referenced_in": [
+        "train_yolo.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\benchmarks.py",
+        ".gitignore\\yolov5\\detect.py",
+        ".gitignore\\yolov5\\export.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\README.md",
+        ".gitignore\\yolov5\\README.zh-CN.md",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\val.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\models\\common.py",
+        ".gitignore\\yolov5\\models\\tf.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\val.py",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\clearml\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\hpo.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolo_acne_detection\\acne_localization\\opt.yaml",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "acne_classifier_mobilenetv2.keras",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\acne_classifier_mobilenetv2.keras"
+    },
+    {
+      "path": "acne_classifier_mobilenetv2_finetuned_final.keras",
+      "referenced_in": [
+        "acne-classification-using-cnn.ipynb",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "acne_classifier_mobilenetv2_improved.keras",
+      "referenced_in": [
+        "acne-classification-using-cnn.ipynb",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "acne_classifier_resnet50.keras",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\acne_classifier_resnet50.keras"
+    },
+    {
+      "path": "acne_synthetic_data.csv",
+      "referenced_in": [
+        "generate_synthetic_data.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "evaluation_results\\evaluation_summary.csv",
+      "referenced_in": [
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "plot_yolov8_results.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "evaluation_results_yolov5\\yolov5_evaluation_summary.csv",
+      "referenced_in": [
+        "evaluate_yolov5_all.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\basic_vs_active_rf.pkl",
+      "referenced_in": [
+        "train_simple_random_forest.py",
+        "routes\\prediction_routes.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best1.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "README.md",
+        "train_yolo_rare_classes.py",
+        "runs\\train\\exp2\\opt.yaml",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best2.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "train_yolo_rare_classes.py",
+        "runs\\train\\exp3\\opt.yaml",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best3.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_model_full.py",
+        "evaluate_yolov5_all.py",
+        "train_yolo_rare_classes.py",
+        "runs\\train\\exp4\\opt.yaml",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best4.pt",
+      "referenced_in": [
+        "check_model_classes.py",
+        "evaluate_all_models.py",
+        "evaluate_best4.py",
+        "evaluate_high_accuracy.py",
+        "evaluate_yolov5_all.py",
+        "README.md",
+        "train_yolo_rare_classes.py",
+        "runs\\train\\exp5\\opt.yaml",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best5.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_high_accuracy.py",
+        "evaluate_yolov5_all.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best_acne_yolov8s_4class.pt",
+      "referenced_in": [
+        "check_inference.py",
+        "check_model_classes.py",
+        "evaluate_latest_model.py",
+        "evaluate_yolov8_all.py",
+        "generate_confusion_matrix.py",
+        "train_data2.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "runs\\train\\acne_high_res_test\\args.yaml",
+        "runs\\train\\acne_yolov8s_refinement\\args.yaml",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best_acne_yolov8s_single_class.pt",
+      "referenced_in": [
+        "ensemble_web_integration.py",
+        "evaluate_integrated_model.py",
+        "routes\\prediction_routes.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\best_large.pt",
+      "referenced_in": [
+        "evaluate_exp_large.py",
+        "trainingfile\\train_yolo_large.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\last2.pt",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\models\\last2.pt"
+    },
+    {
+      "path": "models\\last3.pt",
+      "referenced_in": [
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\last4.pt",
+      "referenced_in": [
+        "train_yolo_rare_classes.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\last5.pt",
+      "referenced_in": [
+        "trainingfile\\train_yolo_high_accuracy.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\master_labels.pkl",
+      "referenced_in": [
+        "routine_generator.ipynb",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\morning_forests.pkl",
+      "referenced_in": [
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\morning_map.pkl",
+      "referenced_in": [
+        "routine_generator.ipynb",
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\night_forests.pkl",
+      "referenced_in": [
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\night_map.pkl",
+      "referenced_in": [
+        "routine_generator.ipynb",
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\routine_model.pkl",
+      "referenced_in": [
+        "routine_generator.ipynb",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\skin_map.pkl",
+      "referenced_in": [
+        "routine_generator.ipynb",
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\weekly_forests.pkl",
+      "referenced_in": [
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "models\\weekly_map.pkl",
+      "referenced_in": [
+        "routine_generator.ipynb",
+        "models\\routine_recommender.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "recommender_model.pkl",
+      "referenced_in": [
+        "end_to_end_pipeline.py",
+        "generate_synthetic_data.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_high_res_test\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_high_res_test\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_high_res_test\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8m_4class\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8m_4class\\weights\\epoch0.pt",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\runs\\train\\acne_yolov8m_4class\\weights\\epoch0.pt"
+    },
+    {
+      "path": "runs\\train\\acne_yolov8m_4class\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8s_4class\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8s_4class\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8s_4class\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8s_refinement\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8s_refinement\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\acne_yolov8s_refinement\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp2\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp2\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp2\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp3\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp3\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp3\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp4\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp4\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp4\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp5\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp5\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp5\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp_large\\results.csv",
+      "referenced_in": [
+        "evaluate_best4.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\utils\\plots.py",
+        ".gitignore\\yolov5\\utils\\loggers\\__init__.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\__init__.py",
+        ".gitignore\\yolov5\\utils\\segment\\plots.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp_large\\weights\\best.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "evaluate_yolov5_all.py",
+        "evaluate_yolov8_all.py",
+        "train_data2.py",
+        "train_yolo.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\hubconf.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\.github\\workflows\\ci-testing.yml",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\classify\\tutorial.ipynb",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\torch_utils.py",
+        "trainingfile\\traini_yolov8.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_large.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "runs\\train\\exp_large\\weights\\last.pt",
+      "referenced_in": [
+        "evaluate_all_models.py",
+        "train_yolo.py",
+        "train_yolo_rare_classes.py",
+        "yolo_localization.py",
+        ".gitignore\\yolov5\\train.py",
+        ".gitignore\\yolov5\\tutorial.ipynb",
+        ".gitignore\\yolov5\\classify\\train.py",
+        ".gitignore\\yolov5\\segment\\train.py",
+        ".gitignore\\yolov5\\segment\\tutorial.ipynb",
+        ".gitignore\\yolov5\\utils\\general.py",
+        ".gitignore\\yolov5\\utils\\aws\\resume.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\comet_utils.py",
+        ".gitignore\\yolov5\\utils\\loggers\\comet\\README.md",
+        ".gitignore\\yolov5\\utils\\loggers\\wandb\\wandb_utils.py",
+        "trainingfile\\train_yolo_high_accuracy.py",
+        "trainingfile\\train_yolo_longer.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "skin_analysis.db",
+      "referenced_in": [
+        "check_db.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "skincare_routine_dataset.csv",
+      "referenced_in": [
+        "routine_generator.ipynb",
+        "synthetic_dataset.ipynb",
+        "train_simple_random_forest.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "test_sqlite.db-journal",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\test_sqlite.db-journal"
+    },
+    {
+      "path": "yolo26n.pt",
+      "referenced_in": [
+        ".git\\index"
+      ],
+      "moved_to": "D:\\skin_project - Copy - Copy\\archive\\20260614025451\\yolo26n.pt"
+    },
+    {
+      "path": "yolov5l.pt",
+      "referenced_in": [
+        ".gitignore\\yolov5\\README.md",
+        ".gitignore\\yolov5\\README.zh-CN.md",
+        "runs\\train\\exp_large\\opt.yaml",
+        "trainingfile\\train_yolo_large.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "yolov8m.pt",
+      "referenced_in": [
+        "trainingfile\\traini_yolov8.py",
+        ".git\\index"
+      ]
+    },
+    {
+      "path": "yolov8s.pt",
+      "referenced_in": [
+        "train_data2.py",
+        "train_yolov8.py",
+        "train_yolov81.py",
+        "runs\\train\\acne_yolov8m_4class\\args.yaml",
+        "runs\\train\\acne_yolov8s_4class\\args.yaml",
+        ".git\\index"
+      ]
+    }
+  ]
+}
